@@ -307,9 +307,9 @@ http://192.168.0.78:3000
 - [x] Chave GPG
 - [x] Grafana instalado
 - [x] Serviço configurado
-- [ ] Integração com Zabbix
-- [ ] Dashboards
-- [ ] Alertas
+- [x] Integração com Zabbix
+- [x] Dashboards
+- [x] Alertas
 
 ## 9. Próximas etapas
 
@@ -325,6 +325,8 @@ http://192.168.0.78:3000
 - Criar triggers
 - Criar alertas
 
+![Hosts Zabbix](imagens/hosts-zabbix.png)
+
 ### Grafana
 
 - Acessar a interface
@@ -333,6 +335,8 @@ http://192.168.0.78:3000
 - Criar painéis de CPU, memória, disco e rede
 - Configurar alertas
 - Criar dashboard executivo
+
+![Dashboard Grafana](imagens/grafana-dashboard.png)
 
 ## 10. Objetivo profissional
 
@@ -359,22 +363,6 @@ Este laboratório demonstra conhecimentos práticos em:
 
 O projeto faz parte da preparação prática para atuação em **Cloud, DevOps, infraestrutura e monitoramento**.
 
-## 11. Segurança
-
-Não publicar no GitHub:
-
-- Senhas
-- Tokens
-- Chaves privadas
-- Credenciais
-- Arquivos `.env` com dados reais
-- Strings de conexão contendo senhas
-
-Use placeholders:
-
-```text
-DBPassword=SUA_SENHA_AQUI
-```
 
 ## Referências
 
